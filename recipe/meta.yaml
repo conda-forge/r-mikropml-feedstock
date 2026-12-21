@@ -3,7 +3,7 @@
 
 package:
   name: r-mikropml
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3957047dfe17c0d4f74306c6d29e18f01aa6a0c39f6383183e48f09e292ef09c
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
